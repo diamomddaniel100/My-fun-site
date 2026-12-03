@@ -10,9 +10,9 @@ import re
 # ==========================================
 # 👇 YOUR TELEGRAM DETAILS 👇
 # ==========================================
-BOT_TOKEN = "9097917343:AAFkTAfneAtY-xPXKXDc9C1-vo6tzshqyxI"
-CHAT_ID = "8950865255"
 import os
+BOT_TOKEN = os.environ.get("9097917343:AAFkTAfneAtY-xPXKXDc9C1-vo6tzshqyxI")
+CHAT_ID = os.environ.get("8950865255")
 PORT = int(os.environ.get("PORT", 8080))
 # ==========================================
 
